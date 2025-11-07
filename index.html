@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reprodutor de Mídia HTML5</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #007bff;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #495057;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-left: 10px;
+            border-left: 4px solid #007bff;
+        }
+
+        /* Estilo para o Reprodutor de Vídeo */
+        .video-player {
+            width: 100%;
+            /* Para garantir que o vídeo ocupe o espaço disponível */
+        }
+
+        /* Estilo para o Reprodutor de Áudio */
+        .audio-player {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        p.note {
+            background-color: #fff3cd;
+            color: #856404;
+            padding: 15px;
+            border: 1px solid #ffeeba;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        code {
+            background-color: #e9ecef;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Reprodutor de Mídia HTML5 Nativo</h1>
+
+        <p class="note">
+            <strong>Nota Importante:</strong> Para que este código funcione, você precisa ter arquivos de mídia válidos nos locais especificados por <code>src</code>.
+        </p>
+        
+        <h2>🎬 Reprodutor de Vídeo</h2>
+        <p>A tag <code>&lt;video&gt;</code> é usada para incorporar vídeo.</p>
+
+        <video class="video-player" controls preload="metadata" poster="https://via.placeholder.com/800x450?text=Substitua+pelo+Seu+Video">
+            <source src="seu_video.mp4" type="video/mp4">
+            
+            <source src="seu_video.webm" type="video/webm">
+            
+            <p>Seu navegador não suporta a tag de vídeo HTML5.</p>
+        </video>
+        
+        <hr style="margin: 40px 0; border: 0; border-top: 1px dashed #ccc;">
+
+        <h2>🎧 Reprodutor de Áudio</h2>
+        <p>A tag <code>&lt;audio&gt;</code> é usada para incorporar áudio.</p>
+        
+        <audio class="audio-player" controls>
+            <source src="sua_musica.mp3" type="audio/mpeg">
+            
+            <source src="sua_musica.ogg" type="audio/ogg">
+            
+            <p>Seu navegador não suporta a tag de áudio HTML5.</p>
+        </audio>
+
+    </div>
+
+</body>
+</html>
